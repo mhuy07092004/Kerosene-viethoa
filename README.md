@@ -5,214 +5,201 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/aadce566-5bf6-4934-87b0-90f92bcfca14" alt="Kerosene 0.13.0 menu: Main Menu, Search All, Favorites, Give Weapons and Item Spawner" width="100%">
+  <img src="https://github.com/user-attachments/assets/aadce566-5bf6-4934-87b0-90f92bcfca14" alt="Menu Kerosene 0.13.0: Menu chính, Tìm mọi thứ, Yêu thích, Cấp vũ khí và Triệu hồi vật phẩm" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=_8GTZNQ_laI"><b>▶ Watch the Kerosene 0.9.0 showcase</b></a>
+  <a href="https://www.youtube.com/watch?v=_8GTZNQ_laI"><b>▶ Xem video giới thiệu Kerosene 0.9.0</b></a>
 </p>
 
-<p align="center">A free, open-source story-mode menu for <b>GTA VI</b>, built on the <b>ViceHook</b> SDK.</p>
+<p align="center">Menu chế độ cốt truyện miễn phí, mã nguồn mở cho <b>GTA VI</b>, xây trên SDK <b>ViceHook</b>.</p>
 
 <p align="center">
-  <b><a href="https://kerosene.gg/download/">Download the latest release</a></b> · <a href="https://kerosene.gg">kerosene.gg</a> · <b>Source:</b> <a href="https://github.com/ACDevkit/Kerosene">GitHub</a> (mirror: <a href="https://git.kerosene.gg/ACDevKit/Kerosene">git.kerosene.gg/ACDevKit/Kerosene</a>)
+  <b><a href="https://kerosene.gg/download/">Tải bản phát hành mới nhất</a></b> · <a href="https://kerosene.gg">kerosene.gg</a> · <b>Mã nguồn:</b> <a href="https://github.com/ACDevkit/Kerosene">GitHub</a> (bản sao: <a href="https://git.kerosene.gg/ACDevKit/Kerosene">git.kerosene.gg/ACDevKit/Kerosene</a>)
 </p>
 
 <p align="center">
-  <b>Community:</b> <a href="https://discord.gg/sDN7XhsYy7">Discord</a> · <a href="https://fluxer.gg/FzUNNmdM">Fluxer</a> · <a href="https://www.youtube.com/@GetKerosene">YouTube</a> · <a href="https://x.com/KEROSENEGG">X</a>
+  <b>Cộng đồng:</b> <a href="https://discord.gg/sDN7XhsYy7">Discord</a> · <a href="https://fluxer.gg/FzUNNmdM">Fluxer</a> · <a href="https://www.youtube.com/@GetKerosene">YouTube</a> · <a href="https://x.com/KEROSENEGG">X</a>
 </p>
 
-Which download: Kerosene runs on GTA VI 1.0.2.1, the Xbox Series build. Find your emulator below.
+Chọn file tải: Kerosene chạy trên GTA VI 1.0.2.1, bản build Xbox Series. Tìm trình giả lập của bạn bên dưới.
 
-| Your build | You download |
+| Bản build của bạn | Bạn tải |
 |---|---|
 | **VIctory**, **foxhound**, **Ocean Drive**, **darner** | [`Kerosene-<version>-victory-darner.zip`](https://kerosene.gg/download/victory-darner) |
-| **larp** (CNF) and its forks: GIMZZY's build, **larp-amd**, **larp-more-better**, **Nerr**, **MiniXS**, LarpCity, **bandaid**; also **Vodka**, **vodka-rdna** and **SHADDER** | `Kerosene-<version>-larp.zip` from [kerosene.gg/download](https://kerosene.gg/download/) |
+| **larp** (CNF) và các nhánh: bản GIMZZY, **larp-amd**, **larp-more-better**, **Nerr**, **MiniXS**, LarpCity, **bandaid**; cùng **Vodka**, **vodka-rdna** và **SHADDER** | `Kerosene-<version>-larp.zip` từ [kerosene.gg/download](https://kerosene.gg/download/) |
 
-Not sure? Download either one and run `install.bat`: it finds your game and tells you if it's the wrong zip.
+Không chắc? Tải một trong hai gói rồi chạy `install.bat`: công cụ sẽ tìm game và báo nếu bạn tải nhầm file zip.
 
-## New in 0.14.0
+## Mới trong 0.14.0
 
-- **Drivetrain & Sound** (Vehicle > Drivetrain & Sound, [#211](https://github.com/ACDevkit/Kerosene/pull/211) by
-  [Daniel210191](https://github.com/Daniel210191)): a manual gearbox or a quicker automatic, launch control, traction
-  and stability control, exhaust pops and flames, and a tachometer. All off until you turn it on; the
-  [driving guide](docs/DRIVETRAIN.md) has the controls.
-- **No Restricted Areas** (World > Restricted Areas, EXP, [#290](https://github.com/ACDevkit/Kerosene/pull/290) by
-  [artinMirzay](https://github.com/artinMirzay)): weapons, fighting anyone and car theft around story houses, each on
-  its own switch.
-- **Sprint Indoors** (Player > Movement, [#296](https://github.com/ACDevkit/Kerosene/pull/296) by
-  [Daniel210191](https://github.com/Daniel210191)): run and sprint in shops, rooms and walk-only areas.
-- **Wear Their Look holds after the prison chapter**: no more flickering back to Jason's or Lucia's own face and body,
-  and Revert brings them back as themselves.
-- **Bodyguards** ([#90](https://github.com/ACDevkit/Kerosene/pull/90) by [atatotata](https://github.com/atatotata)):
-  they carry the loadout you pick, follow you again after a fight, work with aim assist, and can go after hostiles,
-  wait at the door while you're inside and climb when stuck.
-- **Auto Drive follows the GPS route** ([#229](https://github.com/ACDevkit/Kerosene/pull/229) by
-  [D-E-N-U](https://github.com/D-E-N-U), [#181](https://github.com/ACDevkit/Kerosene/pull/181) by
+- **Hệ thống truyền động & âm thanh** (Xe > Hệ thống truyền động & âm thanh, [#211](https://github.com/ACDevkit/Kerosene/pull/211) bởi
+  [Daniel210191](https://github.com/Daniel210191)): hộp số sàn thủ công hoặc tự động nhanh hơn, launch control, kiểm soát lực kéo
+  và ổn định, tiếng pô và lửa xả, đồng hồ vòng tua. Tất cả tắt cho đến khi bạn bật;
+  [hướng dẫn lái xe](docs/DRIVETRAIN.md) có phím điều khiển.
+- **Bỏ khu vực cấm** (Thế giới > Khu vực cấm, EXP, [#290](https://github.com/ACDevkit/Kerosene/pull/290) bởi
+  [artinMirzay](https://github.com/artinMirzay)): vũ khí, đánh nhau với bất kỳ ai và trộm xe quanh nhà trong cốt truyện — mỗi mục một công tắc riêng.
+- **Chạy nhanh trong nhà** (Người chơi > Di chuyển, [#296](https://github.com/ACDevkit/Kerosene/pull/296) bởi
+  [Daniel210191](https://github.com/Daniel210191)): chạy và sprint trong cửa hàng, phòng và khu chỉ đi bộ.
+- **Mặc diện mạo họ giữ sau chương nhà tù**: không còn nhấp nháy về mặt và thân hình Jason hay Lucia; Hoàn tác đưa họ về đúng bản thân.
+- **Vệ sĩ** ([#90](https://github.com/ACDevkit/Kerosene/pull/90) bởi [atatotata](https://github.com/atatotata)):
+  mang bộ trang bị bạn chọn, bám theo sau trận đánh, dùng được với hỗ trợ ngắm, có thể tấn công kẻ thù,
+  đợi ở cửa khi bạn vào trong và leo khi bị kẹt.
+- **Lái tự động theo tuyến GPS** ([#229](https://github.com/ACDevkit/Kerosene/pull/229) bởi
+  [D-E-N-U](https://github.com/D-E-N-U), [#181](https://github.com/ACDevkit/Kerosene/pull/181) bởi
   [chendaleiQ](https://github.com/chendaleiQ)).
-- **Locations land on the street, not the roof**, and walk-in hotels at their door
-  ([#84](https://github.com/ACDevkit/Kerosene/pull/84) by [MaximiliumM](https://github.com/MaximiliumM)).
-- **Super Punch throws on contact** ([#227](https://github.com/ACDevkit/Kerosene/pull/227) by
+- **Dịch chuyển xuống đường, không còn mái nhà**, và khách sạn đi bộ vào đúng cửa
+  ([#84](https://github.com/ACDevkit/Kerosene/pull/84) bởi [MaximiliumM](https://github.com/MaximiliumM)).
+- **Đấm siêu mạnh ném người khi chạm** ([#227](https://github.com/ACDevkit/Kerosene/pull/227) bởi
   [codeApe-7](https://github.com/codeApe-7)).
-- **Put Clothes Back puts back every piece**, and Wearing Now keeps what you take off to put back
-  ([#83](https://github.com/ACDevkit/Kerosene/pull/83) by [MaximiliumM](https://github.com/MaximiliumM)).
-- **Aim Assist works with the menu open**, and **theme pictures stay still** while you scroll.
+- **Mặc lại quần áo trả lại từng món**, và Đang mặc giữ phần bạn cởi để mặc lại sau
+  ([#83](https://github.com/ACDevkit/Kerosene/pull/83) bởi [MaximiliumM](https://github.com/MaximiliumM)).
+- **Hỗ trợ ngắm hoạt động khi menu mở**, và **ảnh chủ đề đứng yên** khi cuộn.
 
-## New in 0.13.5
+## Mới trong 0.13.5
 
-- **The Workshop (Main Menu > Workshop):** [kerosene.gg/workshop](https://kerosene.gg/workshop/) in the game. Try a
-  theme on, then install, update or remove any theme or addon with one press. Only checked releases are listed, and
-  nothing goes online until you turn it on.
-- **Theme Studio (Settings > Appearance > Theme Studio):** make your own theme in the menu, see every change at once,
-  and export it to share.
-- **Themes style every part of the menu:** corners, gradients, glows, pictures and GIFs, fonts, sounds and particles.
-  Every key, and a playground to try them: the [themes guide](https://kerosene.gg/docs/themes/).
-- **Addons draw on the screen** (speedometers, minimaps, HUDs) in widgets you move or hide in Settings > HUD Widgets,
-  with hotkeys you change in Settings > Hotkeys > Addon Hotkeys. Making one: the
-  [addons guide](https://kerosene.gg/docs/addons/).
+- **Workshop (Menu chính > Workshop):** [kerosene.gg/workshop](https://kerosene.gg/workshop/) ngay trong game. Thử chủ đề, rồi cài, cập nhật hoặc gỡ chủ đề/addon một nút. Chỉ liệt kê bản phát hành đã kiểm tra;
+  không lên mạng cho đến khi bạn bật.
+- **Theme Studio (Cài đặt > Giao diện > Theme Studio):** tạo chủ đề riêng trong menu, xem mọi thay đổi cùng lúc
+  và xuất để chia sẻ.
+- **Chủ đề tùy biến mọi phần menu:** góc, gradient, phát sáng, ảnh và GIF, font, âm thanh và hạt. Mọi khóa,
+  và sân chơi để thử: [hướng dẫn chủ đề](https://kerosene.gg/docs/themes/).
+- **Addon vẽ lên màn hình** (đồng hồ tốc độ, minimap, HUD) trong widget bạn di chuyển hoặc ẩn ở Cài đặt > Widget HUD,
+  phím tắt đổi ở Cài đặt > Phím tắt > Phím tắt addon. Cách làm addon:
+  [hướng dẫn addon](https://kerosene.gg/docs/addons/).
 
-Older releases, and every change with credits: the [changelog](CHANGELOG.md).
+Các bản cũ hơn và mọi thay đổi kèm ghi nhận: [changelog](CHANGELOG.md).
 
-## Install
+## Cài đặt
 
-1. Download the zip for your build (the table at the top) from [kerosene.gg/download](https://kerosene.gg/download/).
-2. Extract it and double-click **`install.bat`**: **[1]** finds your game, or **[2]** drag in your emulator's .exe
-   (`victory.exe`, `darner.exe`, `larp.exe`, `vodka.exe`, `Shadder.exe`...). It backs up what it replaces and needs no
-   admin rights.
-3. Start the game and press the menu key:
+1. Tải file zip đúng build (bảng trên) từ [kerosene.gg/download](https://kerosene.gg/download/).
+2. Giải nén và chạy đôi **`install.bat`**: **[1]** tìm game, hoặc **[2]** kéo thả file .exe trình giả lập
+   (`victory.exe`, `darner.exe`, `larp.exe`, `vodka.exe`, `Shadder.exe`...). Sao lưu file bị thay thế và không cần quyền admin.
+3. Mở game và nhấn phím menu:
 
-| Emulator | Menu key |
+| Trình giả lập | Phím menu |
 |---|---|
 | VIctory, foxhound, Ocean Drive | **F7** |
 | darner | **F6** |
-| larp, GIMZZY's build, larp-amd, larp-more-better, LarpCity, MiniXS, bandaid, Vodka, vodka-rdna, SHADDER | **F4** |
+| larp, bản GIMZZY, larp-amd, larp-more-better, LarpCity, MiniXS, bandaid, Vodka, vodka-rdna, SHADDER | **F4** |
 | Nerr | **F5** |
-| Any, on a pad | **RB + d-pad left** (R1 + left) |
+| Bất kỳ, dùng tay cầm | **RB + d-pad trái** (R1 + trái) |
 
-**Updating:** close the game and run **`update.bat`** (in the zip and in your `Kerosene` folder). It keeps your settings
-and saves. **Linux (Wine, Proton, Steam Deck):** the same zips; run **`bash install.sh`** and later **`bash update.sh`**.
+**Cập nhật:** tắt game rồi chạy **`update.bat`** (trong zip và trong thư mục `Kerosene`). Giữ nguyên cài đặt
+và save. **Linux (Wine, Proton, Steam Deck):** cùng các gói zip; chạy **`bash install.sh`** và sau đó **`bash update.sh`**.
 
-Installing by hand, which .exe to drag in, Linux details and troubleshooting: the
-[docs](https://kerosene.gg/docs/#install), or [release/INSTALL.txt](release/INSTALL.txt) (larp and its forks:
-[release/INSTALL-larp.txt](release/INSTALL-larp.txt)), also in each zip. Keep only **one** copy of Kerosene in the mods
-folder.
+Cài thủ công, file .exe nào kéo vào, chi tiết Linux và xử lý lỗi: [tài liệu](https://kerosene.gg/docs/#install),
+hoặc [release/INSTALL.txt](release/INSTALL.txt) (larp và nhánh: [release/INSTALL-larp.txt](release/INSTALL-larp.txt)),
+có trong mỗi zip. Chỉ để **một** bản Kerosene trong thư mục mod.
 
-## Features
+## Tính năng
 
-- **Player:** God Mode, health regeneration, armour, No Ragdoll, No Vehicle Ejection, Run Speed up to 5x, Sprint Indoors, Super Jump (and Explosive Landing), Unlimited Focus,
-  invisibility, wanted level (6 stars, lock), Heat, Criminal Profile, Training Levels and Relationship, Swap Character,
-  Noclip, First Person, cash and BuckMe (with locks)
-- **Model Changer:** become any of 2,540 peds in 27 categories (304 animals, with controls to attack, jump, call and fly), Wear Their
-  Look, Play as / Copy Nearest NPC, Saved NPCs, Saved Character Looks, Restore Character (Failsafe)
-- **Wardrobe:** the game's whole 6,311-piece catalog for Jason, Lucia and any ped, plus 10,001 NPC pieces (police,
-  SWAT and military gear, novelty masks, animal costumes), outfits 1:1 that keep everything worn, Character Looks, Take
-  Off Everything, Body Layers, Body Shape (EXP)
-- **Weapons:** every weapon in the game (130, from its own item catalog, by category or maker, with the 130 unique variants), Customize Weapons (every part, finish, color and camo, with stats, setups and the game's own builds), Saved Weapons (200, 1:1), No Spread and No Recoil with spread and bloom sliders, infinite ammo, Remove All Ammo, Aim Assist (silent aim), explosive / incendiary rounds, one-hit kills, Loadouts (200 saved, 1:1)
-- **Vehicles:** all 327 models by their real names with each one's own picture from the game, every version and preset (police, taxi, lifeguard, special kits),
-  a Mod Shop with every slot and part, Wheels & Tires, Saved Vehicles (1:1, up to 200), Brake Power, repair and
-  performance, custom paint, nitrous, Police Siren, Auto Drive, Grip, Vehicle Jump, fuel and keys, no trackers;
-  Drivetrain & Sound: manual gearbox and clutch, launch control, TCS and ESC, exhaust pops and burble, a tachometer
-- **Spawner:** vehicles, peds and bodyguards that follow you and fight for you; Spawn by Hash: any vehicle, ped, object,
-  clothing piece, vehicle part, weapon, preset or inventory item by its hash or name (Ctrl+V pastes); Item Spawner: 1,627
-  items (every STAKS card, treasure, magazine, book, membership, valuable and story item) into your inventory, Missing Only
-- **Teleport:** waypoint, undo, saved spots, 1,414 named places, coordinates; always lands on the ground
-- **World:** time and every weather type, falling snow (EXP), Fix Game Weather (the game's stuck weather on 1.0.2.1), No Restricted Areas (EXP: weapons, shooting or fighting anyone, throwing and car theft where the game won't let you, each on its own switch), Clear Area, Reveal Map, traffic and ped density, riots, gravity
-- **Director tools:** freecam, Ghost Observer, Clean Recording Mode, slow motion, speedometer, ESP and minimap blips,
-  1,424 animations, NPC Inspector
-- **Spooner:** place, drag, rotate, freeze and attach objects, vehicles and peds from a free camera (Spooner Mode has
-  its own hotkey), an object browser in the camera with search, about 4,800 object names plus every vehicle and ped;
-  every key can be changed, and it all works on a controller
-- **Sandbox:** 24 toys: Tornado, Black Hole, Vehicle Gun, Super Punch, Ground Slam, Telekinesis, Shockwave, Force Field,
-  Gravity Inverter, Car / Ped Rain, Meteor Shower, Earthquake, Low-Gravity Cars, Freeze / Gravity / Ragdoll / Money
-  Guns, Ejector Seat, Dash, Fire Trail, Ignition Touch, Chain Explosions, Zombie Mode
-- **Training Levels (game 1.0.2.1):** each character's strength, cardio and focus level, points and workouts, locks
-  that hold between sessions, Max Out Training, and max health and stamina (+10 per level, as the game's workouts
-  give). Save and reload after a strength change to see the new body.
-- **Menu:** Search All (the whole menu, vehicles, peds, weapons, places and animations by name, as you type), Favorites
-  (50 options and pages of your own, and lists of your favorite vehicles, peds, weapons, items, places and animations), Remember Options, Key Bindings, hotkeys on keyboard or pad, 9 languages,
-  custom themes, addons, the Workshop (themes and addons from kerosene.gg, installed and updated in the menu), Reset
-  Kerosene (settings and characters back to how they were)
+- **Người chơi:** Bất tử, hồi máu, giáp, Không ngã ragdoll, Không bị văng khỏi xe, Tốc độ chạy đến 5x, Chạy nhanh trong nhà, Super Jump (và tiếp đất nổ), Focus không giới hạn,
+  tàng hình, mức truy nã (6 sao, khóa), Heat, Hồ sơ tội phạm, Cấp luyện tập và Quan hệ, Đổi nhân vật,
+  Noclip, Góc nhìn thứ nhất, tiền mặt và BuckMe (có khóa)
+- **Đổi model:** hóa thân bất kỳ trong 2.540 ped thuộc 27 danh mục (304 động vật, có điều khiển tấn công, nhảy, gọi và bay), Mặc diện mạo họ,
+  Chơi với / Sao chép NPC gần nhất, NPC đã lưu, Diện mạo nhân vật đã lưu, Khôi phục nhân vật (Failsafe)
+- **Tủ đồ:** toàn bộ 6.311 món trong game cho Jason, Lucia và mọi ped, cộng 10.001 món NPC (cảnh sát,
+  SWAT, quân đội, mặt nạ, trang phục thú), outfit 1:1 giữ nguyên mọi món đang mặc, Diện mạo nhân vật, Cởi hết, Lớp cơ thể, Hình dáng cơ thể (EXP)
+- **Vũ khí:** mọi vũ khí trong game (130, từ catalog riêng, theo danh mục hoặc hãng, 130 biến thể), Tùy chỉnh vũ khí (mọi phụ kiện, hoàn thiện, màu và ngụy trang, chỉ số, setup và build sẵn của game), Vũ khí đã lưu (200, 1:1), Không tản và Không giật kèm thanh spread và bloom, đạn vô hạn, Gỡ hết đạn, Hỗ trợ ngắm (silent aim), đạn nổ / cháy, một hit giết, Bộ trang bị (200 bộ, 1:1)
+- **Xe:** cả 327 model theo tên thật, mỗi xe có ảnh từ game, mọi phiên bản và preset (cảnh sát, taxi, cứu hộ, bộ đặc biệt),
+  Mod Shop đầy đủ ô và phụ tùng, Bánh & lốp, Xe đã lưu (1:1, tới 200), Lực phanh, sửa và hiệu năng,
+  sơn tùy chỉnh, nitrous, Còi cảnh sát, Lái tự động, Bám đường, Nhảy xe, nhiên liệu và chìa khóa, không tracker;
+  Hệ thống truyền động & âm thanh: hộp số sàn và côn, launch control, TCS và ESC, tiếng pô và burble, đồng hồ tua
+- **Triệu hồi:** xe, ped và vệ sĩ bám theo và chiến đấu; Triệu hồi theo Hash: xe, ped, vật thể,
+  quần áo, phụ tùng xe, vũ khí, preset hoặc vật phẩm túi đồ theo hash hoặc tên (Ctrl+V dán); Triệu hồi vật phẩm: 1.627
+  món (mọi thẻ STAKS, kho báu, tạp chí, sách, thẻ thành viên, đồ quý và vật cốt truyện) vào túi, Chỉ món còn thiếu
+- **Dịch chuyển:** điểm đánh dấu, hoàn tác, điểm đã lưu, 1.414 địa điểm có tên, tọa độ; luôn đáp xuống mặt đất
+- **Thế giới:** thời gian và mọi kiểu thời tiết, tuyết rơi (EXP), Sửa thời tiết game (thời tiết kẹt trên 1.0.2.1), Bỏ khu vực cấm (EXP: vũ khí, bắn/đánh ai cũng được, ném và trộm xe nơi game cấm — mỗi mục một công tắc), Dọn khu vực, Lộ bản đồ, mật độ xe và người, bạo loạn, trọng lực
+- **Công cụ đạo diễn:** freecam, Ghost Observer, Chế độ quay sạch, slow motion, đồng hồ tốc độ, ESP và blip minimap,
+  1.424 hoạt ảnh, NPC Inspector
+- **Spooner:** đặt, kéo, xoay, đóng băng và gắn vật thể, xe và ped từ camera tự do (Chế độ Spooner có
+  phím tắt riêng), trình duyệt vật thể trong camera có tìm kiếm, khoảng 4.800 tên vật thể cộng mọi xe và ped;
+  mọi phím có thể đổi, chạy đầy đủ trên tay cầm
+- **Sandbox:** 24 đồ chơi: Lốc xoáy, Hố đen, Súng bắn xe, Đấm siêu mạnh, Đập sàn, Telekinesis, Sóng xung kích, Lá chắn lực,
+  Đảo trọng lực, Mưa xe / ped, Mưa thiên thạch, Động đất, Xe trọng lực thấp, Súng đóng băng / trọng lực / ragdoll / tiền,
+  Ghế phóng, Lao nhanh, Vệt lửa, Chạm bốc cháy, Chuỗi nổ, Chế độ zombie
+- **Cấp luyện tập (game 1.0.2.1):** sức mạnh, cardio và focus từng nhân vật, điểm và bài tập, khóa
+  giữ giữa các phiên, Max hóa luyện tập, và máu/stamina tối đa (+10 mỗi cấp như bài tập trong game).
+  Lưu và tải lại sau khi đổi sức mạnh để thấy cơ thể mới.
+- **Menu:** Tìm mọi thứ (toàn menu, xe, ped, vũ khí, địa điểm và hoạt ảnh theo tên khi gõ), Yêu thích
+  (50 tùy chọn và trang riêng, danh sách xe/ped/vũ khí/vật phẩm/địa điểm/hoạt ảnh yêu thích), Ghi nhớ tùy chọn, Gán phím, phím tắt bàn phím hoặc tay cầm, 9 ngôn ngữ,
+  chủ đề tùy chỉnh, addon, Workshop (chủ đề và addon từ kerosene.gg, cài và cập nhật trong menu), Đặt lại Kerosene (cài đặt và nhân vật về mặc định)
 
-Every feature, with its status, is in [docs/FEATURES.md](docs/FEATURES.md) and on [kerosene.gg](https://kerosene.gg/#status).
+Mọi tính năng và trạng thái: [docs/FEATURES.md](docs/FEATURES.md) và [kerosene.gg](https://kerosene.gg/#status).
 
-**Badges:** no badge = checked in the game; **EXP** = built on natives not yet confirmed in game (Settings >
-Experimental Options locks them); **N/A** = no native for it in 1.0.2.1 yet (the row names the alternative).
-*Settings > Advanced > Diagnostics* checks the natives live.
+**Huy hiệu:** không huy hiệu = đã kiểm trong game; **EXP** = dựa trên native chưa xác nhận trong game (Cài đặt >
+Tùy chọn thử nghiệm khóa chúng); **N/A** = chưa có native trên 1.0.2.1 (dòng ghi phương án thay thế).
+*Cài đặt > Nâng cao > Chẩn đoán* kiểm tra native trực tiếp.
 
-## Languages
+## Ngôn ngữ
 
-Tiếng Việt (the default in this build), English, 简体中文, Français, Deutsch, Polski, Español (Latinoamérica),
-Português (Brasil), Русский and Türkçe: **Settings > Language** (*Cài đặt > Ngôn ngữ*), then reload the plugins. Clothing, vehicle, weapon and item names are the game's own in each
-language; anything not translated yet (0.13.0's, 0.13.1's and 0.13.5's new rows, for now) shows in English. To translate:
+Tiếng Việt (mặc định trong bản việt hóa này), English, 简体中文, Français, Deutsch, Polski, Español (Latinoamérica),
+Português (Brasil), Русский và Türkçe: **Cài đặt > Ngôn ngữ**, rồi tải lại plugin. Tên quần áo, xe, vũ khí và vật phẩm dùng bản dịch của game theo ngôn ngữ;
+phần chưa dịch (các dòng mới 0.13.0, 0.13.1 và 0.13.5, tạm thời) hiển thị tiếng Anh. Muốn đóng góp bản dịch:
 [docs/TRANSLATING.md](docs/TRANSLATING.md).
 
-## Controls
+## Điều khiển
 
-| | Keyboard | Pad (Xbox / PlayStation) |
+| | Bàn phím | Tay cầm (Xbox / PlayStation) |
 |---|---|---|
-| Open / close | F7 / F6 / F4 / F5 (see Install)* | RB + d-pad left (R1 + left)* |
-| Move / change value | Arrows (or Num 8 2 4 6) | d-pad |
-| Select / Back | Enter (Num 5) / Backspace or - (Num 0) | A / B (cross / circle) |
-| Search All / Favorites | / on any page / = on any row (Shift+= the page) | Main Menu > Search All / Favorites > Add Favorite |
-| Noclip, freecam | WASD, Space/E up, Ctrl/Q down, Shift fast, Alt slow | sticks, triggers |
-| Hotkeys and Key Bindings | keys you pick* | two buttons you pick* |
+| Mở / đóng | F7 / F6 / F4 / F5 (xem Cài đặt)* | RB + d-pad trái (R1 + trái)* |
+| Di chuyển / đổi giá trị | Mũi tên (hoặc Num 8 2 4 6) | d-pad |
+| Chọn / Quay lại | Enter (Num 5) / Backspace hoặc - (Num 0) | A / B (cross / circle) |
+| Tìm mọi thứ / Yêu thích | / trên mọi trang / = trên mọi dòng (Shift+= trang đó) | Menu chính > Tìm mọi thứ / Yêu thích > Thêm yêu thích |
+| Noclip, freecam | WASD, Space/E lên, Ctrl/Q xuống, Shift nhanh, Alt chậm | cần gạt, trigger |
+| Phím tắt và Gán phím | phím bạn chọn* | hai nút bạn chọn* |
 
-\* Change them in **Settings > Hotkeys** (your addons' own: **Settings > Hotkeys > Addon Hotkeys**). The automatic keys avoid each emulator's own; the full list, and the
-Spooner's controls, are in the [docs](https://kerosene.gg/docs/#hotkeys). Xbox, PlayStation and Switch Pro pads work
-over USB or Bluetooth with nothing to install, and WASD still drives while the menu is open.
+\* Đổi trong **Cài đặt > Phím tắt** (addon riêng: **Cài đặt > Phím tắt > Phím tắt addon**). Phím mặc định tránh trùng từng trình giả lập; danh sách đầy đủ và
+điều khiển Spooner: [tài liệu](https://kerosene.gg/docs/#hotkeys). Tay cầm Xbox, PlayStation và Switch Pro qua USB hoặc Bluetooth không cần cài thêm; WASD vẫn lái xe khi menu mở.
 
-## Workshop, themes and addons
+## Workshop, chủ đề và addon
 
-- **Workshop:** Main Menu > Workshop installs and updates themes and addons from
-  [kerosene.gg/workshop](https://kerosene.gg/workshop/). Every file is checked against a list kerosene.gg signs, and
-  your changes to an addon's settings are kept through updates. Putting something on it:
+- **Workshop:** Menu chính > Workshop cài và cập nhật chủ đề/addon từ
+  [kerosene.gg/workshop](https://kerosene.gg/workshop/). Mọi file được kiểm với danh sách kerosene.gg ký;
+  thay đổi cài đặt addon của bạn được giữ qua các bản cập nhật. Đăng tác phẩm:
   [docs/WORKSHOP.md](docs/WORKSHOP.md).
-- **Themes:** pick one in Settings > Appearance > Theme, make one in the Theme Studio, or write a `.ini` by hand:
-  the [themes guide](https://kerosene.gg/docs/themes/) (also `Kerosene\themes\README.txt`).
-- **Addons:** other plugins that add pages, spawn things, draw on the screen and have hotkeys. Drop the addon's `.asi`
-  next to `Kerosene.asi`, or install it from the Workshop, and only install addons you trust. Making one takes a single
-  C header and two functions: the [addons guide](https://kerosene.gg/docs/addons/), [docs/ADDONS.md](docs/ADDONS.md)
-  and `examples\` (addon API by [NaVAWU](https://github.com/NaVAWU), #30; spawning by [Kyuhl](https://github.com/Kyuhl), #102).
+- **Chủ đề:** chọn trong Cài đặt > Giao diện > Chủ đề, tạo trong Theme Studio, hoặc viết file `.ini` thủ công:
+  [hướng dẫn chủ đề](https://kerosene.gg/docs/themes/) (cũng có `Kerosene\themes\README.txt`).
+- **Addon:** plugin khác thêm trang, triệu hồi, vẽ HUD và có phím tắt. Đặt `.asi` của addon
+  cạnh `Kerosene.asi`, hoặc cài từ Workshop — chỉ cài addon bạn tin cậy. Làm addon chỉ cần một
+  header C và hai hàm: [hướng dẫn addon](https://kerosene.gg/docs/addons/), [docs/ADDONS.md](docs/ADDONS.md)
+  và `examples\` (API addon bởi [NaVAWU](https://github.com/NaVAWU), #30; triệu hồi bởi [Kyuhl](https://github.com/Kyuhl), #102).
 
-## Known limits (alpha)
+## Giới hạn đã biết (alpha)
 
-Playing a single animation clip and skipping a mission have no native in 1.0.2.1 yet. While you play as another model
-the story can't find Jason or Lucia (use Wear Their Look instead). Cash is for build 1.0.2.1 only. The full list, with
-reasons: [docs/KNOWN-LIMITS.md](docs/KNOWN-LIMITS.md).
+Phát một clip hoạt ảnh và bỏ qua nhiệm vụ chưa có native trên 1.0.2.1. Khi chơi model khác,
+cốt truyện không tìm được Jason hay Lucia (dùng Mặc diện mạo họ thay vì đổi model). Tiền mặt chỉ cho build 1.0.2.1. Danh sách đầy đủ và lý do: [docs/KNOWN-LIMITS.md](docs/KNOWN-LIMITS.md).
 
-## Building from source
+## Build từ mã nguồn
 
-Install Visual Studio 2022+ (or the Build Tools) with **Desktop development with C++** and double-click `build.bat`: it
-writes `build\Kerosene.asi` (the ViceHook SDK ships in `sdk\vicehook`). `release.bat` makes the two zips and their
-SHA-256 list in `dist\`. On Linux or macOS, `make` builds the same `Kerosene.asi` with clang-cl and
-[xwin](https://github.com/Jake-Shadle/xwin) (saucecode's #118). The first build downloads the pinned SafetyHook 0.7.0
-source zip that Drivetrain & Sound's game callbacks use (hash-checked; put it in `build\` to build offline). Details,
-the code layout and the research notes: [docs/DEVELOPING.md](docs/DEVELOPING.md).
+Cài Visual Studio 2022+ (hoặc Build Tools) với **Desktop development with C++** rồi chạy đôi `build.bat`:
+tạo `build\Kerosene.asi` (SDK ViceHook có sẵn trong `sdk\vicehook`). `release.bat` tạo hai file zip và
+danh sách SHA-256 trong `dist\`. Trên Linux hoặc macOS, `make` build cùng `Kerosene.asi` bằng clang-cl và
+[xwin](https://github.com/Jake-Shadle/xwin) (saucecode's #118). Lần build đầu tải zip mã nguồn SafetyHook 0.7.0 đã ghim
+mà Hệ thống truyền động & âm thanh dùng (kiểm hash; đặt trong `build\` để build offline). Chi tiết,
+cấu trúc mã và ghi chú nghiên cứu: [docs/DEVELOPING.md](docs/DEVELOPING.md).
 
-## Credits
+## Ghi nhận
 
-- [ViceHook](https://github.com/0x000NULL/vicehook) (MIT): the script hook Kerosene runs on (the zips carry it).
-  ScriptHook VI's GTA VI NativeDB
-  (CC BY 4.0): native names. ViceViewerVI / OpenVI-CE name list (MIT): model names. vicerpf: the data scripts' archive
-  tool. [bcpack-rs](https://github.com/Ahmet-Dedeler/bcpack-rs) by Ahmet Dedeler (MIT OR Apache-2.0): Vehicle
-  Pictures' reader of the game's texture store (`src/ttpf.cpp` is a C++ port), with Microsoft's
-  [silicon-rans](https://github.com/microsoft/silicon-rans) (MIT) rANS tables. [GTA VI Landmarks Data](https://map.gtadb.org) (CC BY 4.0) by gtadb.org and contributors: the positions in
-  `locations.txt` (reformatted, regions and categories added). [SafetyHook](https://github.com/cursey/safetyhook) by
-  cursey (BSL-1.0), with [Zydis](https://github.com/zyantific/zydis) and [Zycore](https://github.com/zyantific/zycore-c)
-  (MIT): Drivetrain & Sound's game callbacks. [VIper Manual Transmission](https://github.com/viper-mods/mod-manual-transmission)
-  by viper-community (GPL-3.0-or-later): the research Drivetrain & Sound's gearbox, clutch, truck equipment and exhaust
-  build on (no code of it is in Kerosene); it credits bobinson for the request, tuning and playtesting.
-- Everyone who sent code, research, translations and reports, and the research Kerosene builds on:
-  **[docs/CREDITS.md](docs/CREDITS.md)**. Thank you.
+- [ViceHook](https://github.com/0x000NULL/vicehook) (MIT): script hook Kerosene chạy trên (có trong các gói zip).
+  NativeDB GTA VI của ScriptHook VI
+  (CC BY 4.0): tên native. Danh sách tên ViceViewerVI / OpenVI-CE (MIT). vicerpf: công cụ archive dữ liệu script. [bcpack-rs](https://github.com/Ahmet-Dedeler/bcpack-rs) của Ahmet Dedeler (MIT OR Apache-2.0): đọc kho texture game cho Vehicle
+  Pictures (`src/ttpf.cpp` là bản port C++), kèm bảng rANS [silicon-rans](https://github.com/microsoft/silicon-rans) (MIT) của Microsoft. [GTA VI Landmarks Data](https://map.gtadb.org) (CC BY 4.0) bởi gtadb.org và cộng tác viên: vị trí trong
+  `locations.txt` (định dạng lại, thêm vùng và danh mục). [SafetyHook](https://github.com/cursey/safetyhook) của
+  cursey (BSL-1.0), với [Zydis](https://github.com/zyantific/zydis) và [Zycore](https://github.com/zyantific/zycore-c)
+  (MIT): callback game của Hệ thống truyền động & âm thanh. [VIper Manual Transmission](https://github.com/viper-mods/mod-manual-transmission)
+  của viper-community (GPL-3.0-or-later): nghiên cứu làm nền cho hộp số, côn, thiết bị xe tải và pô
+  (không có mã của mod đó trong Kerosene); ghi nhận bobinson về yêu cầu, tuning và playtest.
+- Mọi người gửi mã, nghiên cứu, bản dịch và báo lỗi, cùng nghiên cứu Kerosene dựa trên:
+  **[docs/CREDITS.md](docs/CREDITS.md)**. Cảm ơn.
 
-`release\THIRD-PARTY.txt` has the details and licences. Not affiliated with Rockstar Games or Take-Two. Story mode
-only; Kerosene never touches online play. This repository contains no game files: the scripts in `tools/` read your own
-copy.
+`release\THIRD-PARTY.txt` có chi tiết và giấy phép. Không liên kết với Rockstar Games hay Take-Two. Chỉ chế độ cốt truyện;
+Kerosene không đụng chế độ online. Kho lưu trữ không chứa file game: script trong `tools/` đọc bản sao game của bạn.
 
-## Licence
+## Giấy phép
 
-Kerosene is MIT-licensed (`LICENSE`), copyright (c) 2026 ACDevkit and the Kerosene contributors. The official source is
-[github.com/ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) (mirrored at [git.kerosene.gg/ACDevKit/Kerosene](https://git.kerosene.gg/ACDevKit/Kerosene)) and the official site is [kerosene.gg](https://kerosene.gg).
-Forks and rebuilds are welcome under the MIT terms: keep the copyright and permission notice in `LICENSE`, and keep the
-third-party credits above and in `release\THIRD-PARTY.txt`, which carry their own terms (the NativeDB and the landmarks
-data need attribution under CC BY 4.0). Third-party parts keep their own licences.
+Kerosene theo giấy phép MIT (`LICENSE`), bản quyền (c) 2026 ACDevkit và cộng tác viên Kerosene. Mã nguồn chính thức:
+[github.com/ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) (bản sao tại [git.kerosene.gg/ACDevKit/Kerosene](https://git.kerosene.gg/ACDevKit/Kerosene)) và trang chính thức [kerosene.gg](https://kerosene.gg).
+Fork và build lại được chào đón theo MIT: giữ thông báo bản quyền và cho phép trong `LICENSE`, và giữ
+ghi nhận bên thứ ba ở trên và trong `release\THIRD-PARTY.txt` (NativeDB và dữ liệu landmark cần ghi nguồn theo CC BY 4.0). Phần bên thứ ba giữ giấy phép riêng.
